@@ -5,3 +5,5 @@
 # Viewing changes = view the changes
 
 # one stop for devops
+
+# Motivation = I will definately get the new job and will leave kyndryl soon
